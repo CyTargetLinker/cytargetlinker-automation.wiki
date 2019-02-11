@@ -1,7 +1,7 @@
 ## CyTargetLinker development
 <table border="0">
 <tr>
-<td><img src="https://scontent-ams3-1.xx.fbcdn.net/v/t1.0-9/25507694_10213301531525635_7958131247040314143_n.jpg?_nc_cat=103&_nc_ht=scontent-ams3-1.xx&oh=1913fa0a5530a83dfb493adeca9d7e8c&oe=5CE44CB8" width="120"/></td>
+<td><img src="https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/img/general/mkutmon.jpeg" width="120"/></td>
 <td>
 <b><a href="https://www.linkedin.com/in/mkutmon/" target="_blank">Martina Summer-Kutmon</a></b>
 <br/>Main developer of CyTargetLinker
@@ -9,7 +9,7 @@
 </td>
 </tr>
 <tr>
-<td><img src="https://media.licdn.com/dms/image/C5603AQH3ou1IWK4DTQ/profile-displayphoto-shrink_800_800/0?e=1555545600&v=beta&t=H3GYZ3tyccyDrahBCa8hvitL41-GEp3rBpABoNhWrnA" width="120"/></td>
+<td><img src="https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/img/general/scoort.jpeg" width="120"/></td>
 <td>
 <b><a href="https://www.linkedin.com/in/susan-steinbusch-coort-6a47542/" target="_blank">Susan Steinbusch-Coort</a></b>
 <br/> Support and project design
