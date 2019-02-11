@@ -1,4 +1,4 @@
-![](http://apps.cytoscape.org/media/cytargetlinker/CTL-logo.png.png)
+![](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/img/general/ctl-logo.png)
 
 Please cite this publication if you are using **CyTargetLinker 4.0.0+** in your research:
 
