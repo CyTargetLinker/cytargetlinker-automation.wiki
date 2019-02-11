@@ -41,6 +41,9 @@ If you are missing a link set for a specific database, species or use case, plea
 ### TF-related link sets
 <table>
 <tr>
+<td><b>Database</b></td><td><b>Interaction Types</b></td><td><b>Link sets</b></td>
+</tr>
+<tr>
 <td>ENCODE</td><td>TF-target interactions</td><td></td>
 </tr>
 <tr>
@@ -54,6 +57,9 @@ If you are missing a link set for a specific database, species or use case, plea
 ### Drug-related link sets
 <table>
 <tr>
+<td><b>Database</b></td><td><b>Interaction Types</b></td><td><b>Link sets</b></td>
+</tr>
+<tr>
 <td>DrugBank</td><td>drug-target interactions</td><td></td>
 </tr>
 <tr>
@@ -63,6 +69,9 @@ If you are missing a link set for a specific database, species or use case, plea
 
 ### Pathway-related link sets
 <table>
+<tr>
+<td><b>Database</b></td><td><b>Interaction Types</b></td><td><b>Link sets</b></td>
+</tr>
 <tr>
 <td>WikiPathways</td><td>gene – pathway associations</td><td></td>
 </tr>
