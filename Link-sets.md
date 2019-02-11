@@ -1,3 +1,5 @@
+![](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/img/icons/network-icon.png)
+
 We provide a number of different **link sets** useful for different types of network extension:
 * MicroRNA-related link sets
 * TF-related link sets
