@@ -1,4 +1,4 @@
-# Welcome to the CyTargetLinker website!
+# Welcome to CyTargetLinker!
 
 
 **Extend your networks in Cytoscape with our CyTargetLinker app!**
