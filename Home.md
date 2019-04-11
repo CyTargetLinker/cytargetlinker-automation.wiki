@@ -1,1 +1,1 @@
-# Welcome to the <span style="color: red">Cy</span><span style="color: green">Target</span><span style="color: blue">Linker</span> website!
+# Welcome to the CyTargetLinker website!
