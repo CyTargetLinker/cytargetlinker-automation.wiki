@@ -10,4 +10,7 @@ First you will need to create a biological network in Cytoscape containing your 
 
 An example datafile, in which two microRNAs known to be involved in obesity are listed, can be found [here](https://github.com/CyTargetLinker/cytargetlinker-tutorials/raw/master/data/microRNAs.xlsx). 
 
-Open the datafile containing the microRNAs in Cytoscape via _File -> Import -> Network -> File_. The default settings, should already recognize the source node and a node attribute column (see Figure 1). After clicking "OK", you will receive the following warning: "No edges will be created in the network; the source column is not selected. Do you want to continue?". Click "Yes".
+Open the datafile containing the microRNAs in Cytoscape via **File -> Import -> Network -> File**. The default settings, should already recognize the source node and a node attribute column (see Figure 1). After clicking "OK", you will receive the following warning: "No edges will be created in the network; the source column is not selected. Do you want to continue?". Click "Yes".
+
+![](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/data/tutorial1_1.png)
+
