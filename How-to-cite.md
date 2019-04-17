@@ -1,3 +1,4 @@
+<img src="https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/img/icons/citation.png" width="80" align="right"/>
 ![](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/img/general/ctl-logo.png)
 
 Please cite this publication if you are using **CyTargetLinker 4.0.0+** in your research:
