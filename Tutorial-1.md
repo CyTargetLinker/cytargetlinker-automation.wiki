@@ -30,4 +30,35 @@ Before starting CyTargetLinker you need to download the link sets of interest an
 ### Step 3 - Extend network in Cytoscape
 Install the CyTargetLinker app via the app manager (**Apps -> App manager**).
 
+Open the CyTargetLinker in Cytoscape via **Apps -> CyTargetLinker -> Extend network**. Thereafter the CyTargetLinker selection panel is displayed.
 
+![](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/data/tutorial1_4.png)
+
+Seetings:
+* Select the user network. This is the biological network you want to extend with regulatory information. Here we select the human microRNAs (‘Sheet 1’ if you haven’t renamed the network yet).
+* Select the network attribute. This is the column containing the identifier which is supported by CyTargetLinker. The supported identifiers are listed in overview of the link sets. For the microRNAs we recommend to use the miRBase accession numbers.
+* Select the directory containing the species specific link sets which you downloaded in step 2.
+* Select the direction of the interaction. The user can decide how he wants to extend the network, i.e., 1) add regulators (interactions from target to source),  2) add targets ( interactions from source to target)  or  3) both (default). Here we add only the targets of the microRNAs.
+
+Click "OK" en thereafter select the link sets containing microRNA-target information from miRTarBase and TargetScan.
+
+![](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/data/tutorial1_5.png)
+
+The extended network is now visualized in a new Cytoscape network (see below). Go to **Apps -> CyTargetLinker -> Show result panel**. You can now select the extended network and see how many interactions were added from each link set (942 from miRTarBase and 2,997 from TargetScan). The edge color indicates from which link set the interaction was added (red for miRTarBase and blue for TargetScan).
+
+![](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/data/tutorial1_6.png)
+
+Since the default layout (forced-directed) is not ideal for this specific extended network, you can try other layouts (e.g. the yFiles organic layout as shown below). This gives you a better idea about how many shared targets the two microRNAs have.
+
+![](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/data/tutorial1_7.png)
+
+***
+
+### Step 4 - Adapt visualization options
+
+At any point can you hide certain link sets by using the "Show/Hide" dropdown box in the results panel. You can also change the edge color used for a specific link set in this panel.
+
+A very useful feature for large networks with multiple link sets containing the same interaction type, you can use the ‘Overlap threshold’ functionality. If you select "2", then you will only see those interactions that are present in at least 2 link sets.
+If you try this in the tutorial network, you will only see 454 microRNA-gene relationships (2 edges between each of them – from each database one, see belo). Those interactions are the ones that are present in both databases.
+
+![](https://github.com/CyTargetLinker/cytargetlinker-tutorials/blob/master/data/tutorial1_8.png)
