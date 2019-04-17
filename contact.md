@@ -14,3 +14,10 @@ Please add the following information in your bug report to make testing easier:
 ## Feature requests
 Add an [issue on GitHub](https://github.com/CyTargetLinker/cytargetlinker-tutorials/issues) with a description of the new feature. Add a label for "enhancement".
 
+***
+
+## FAQ
+Frequently answered questions will come soon.
+
+
+
