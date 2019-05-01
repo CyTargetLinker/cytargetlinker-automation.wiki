@@ -16,7 +16,7 @@ If you are missing a link set for a specific database, species or use case, plea
 ***
 
 ### MicroRNA-related link sets
-<table>
+<table width="100%">
 <tr>
 <td><b>Database</b></td><td><b>Interaction Types</b></td><td><b>Link sets</b></td>
 </tr>
